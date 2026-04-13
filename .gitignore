@@ -1,0 +1,13 @@
+.DS_Store
+*.DS_Store
+
+# Video original de WhatsApp (no se usa en el sitio)
+WhatsApp Video*.mp4
+
+# Frames intermedios de extracción (las que usa la web están en assets/img/clean/)
+assets/img/frame_*.jpg
+
+# Editor/OS
+.vscode/
+.idea/
+Thumbs.db
