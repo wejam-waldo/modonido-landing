@@ -3,153 +3,115 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Organizadores de cocina Modonido. Ordena tu cocina en minutos. Envío gratis a todo Chile. Desde $10.000.">
-<title>Modonido — Organizadores de Cocina | Envío Gratis en Chile</title>
+<meta name="description" content="Modonido — Organizadores de cocina modulares. Diseño que ordena tu vida. Envío gratis a todo Chile.">
+<title>Modonido — Studio del orden doméstico</title>
 <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- Barra superior con logo simple (sin nav) -->
-<header class="bar">
-  <div class="container bar-inner">
-    <a href="#" class="brand" aria-label="Modonido"><img src="assets/logo.svg" alt="Modonido" height="34"></a>
-    <span class="bar-note">🚚 Envío gratis a todo Chile</span>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#" class="brand" aria-label="Modonido"><img src="assets/logo.svg" alt="Modonido" height="38"></a>
+    <nav class="nav-links">
+      <a href="#categorias">Categorías</a>
+      <a href="#historia">Historia</a>
+      <a href="#reel">Reel</a>
+      <a href="#productos">Productos</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#pedido" class="btn btn-ghost">Pedir set →</a>
   </div>
 </header>
 
-<!-- HERO -->
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <span class="eyebrow">Oferta de lanzamiento · -50%</span>
-      <h1>Ordena tu cocina<br>en <em>minutos</em>,<br>no en meses.</h1>
-      <p class="lead">Organizadores modulares Modonido. Diseño simple, fáciles de limpiar, listos para usar. Transforma especias, despensa y cajones sin obras y sin complicaciones.</p>
-
-      <div class="hero-offer">
-        <div class="price-stack">
-          <span class="price-label">Desde</span>
-          <div class="price-line">
-            <span class="old">$20.000</span>
-            <span class="new">$10.000</span>
-          </div>
-          <span class="price-foot">Envío gratis · Pago por transferencia</span>
-        </div>
-        <a href="#pedido" class="btn btn-accent btn-lg">Quiero mi set →</a>
+      <span class="eyebrow">Studio · Chile · Desde 2024</span>
+      <h1>Diseño que <em>ordena</em><br>tu vida <em>diaria</em>.</h1>
+      <p class="lead">Organizadores modulares para la cocina chilena. Piezas simples, materiales honestos, resultados que transforman el espacio en minutos.</p>
+      <div class="hero-actions">
+        <a href="#productos" class="btn btn-dark btn-lg">Ver colección</a>
+        <a href="#historia" class="btn btn-link">Nuestra historia →</a>
       </div>
-
-      <ul class="hero-trust">
-        <li>⭐ 4,9/5 · 312 reseñas</li>
-        <li>✓ Envío gratis</li>
-        <li>✓ Garantía 30 días</li>
-      </ul>
     </div>
     <div class="hero-media">
-      <img src="assets/img/clean/especiero.jpg" alt="Cocina organizada con Modonido">
-      <div class="hero-badge">-50%</div>
+      <img class="hero-img hero-img-a" src="assets/img/clean/especiero.jpg" alt="Especiero Modonido">
+      <img class="hero-img hero-img-b" src="assets/img/clean/despensa.jpg" alt="Despensa organizada Modonido">
     </div>
   </div>
 </section>
 
-<!-- Tira de confianza -->
-<section class="trust">
-  <div class="container trust-inner">
-    <div><strong>+2.400</strong><span>clientes felices</span></div>
-    <div><strong>4,9 ★</strong><span>valoración</span></div>
-    <div><strong>24-72h</strong><span>despacho nacional</span></div>
-    <div><strong>100%</strong><span>libre de BPA</span></div>
+<section class="stats">
+  <div class="container stats-grid">
+    <div><strong>2.400<span>+</span></strong><span class="label">Cocinas ordenadas</span></div>
+    <div><strong>4.9<span>/5</span></strong><span class="label">Valoración media</span></div>
+    <div><strong>72<span>h</span></strong><span class="label">Despacho nacional</span></div>
+    <div><strong>30<span>d</span></strong><span class="label">Garantía total</span></div>
   </div>
 </section>
 
-<!-- 3 beneficios clave -->
-<section class="benefits">
-  <div class="container">
-    <div class="benefits-grid">
-      <article class="benefit">
-        <div class="b-icon">🧩</div>
-        <h3>Aprovecha cada rincón</h3>
-        <p>Modular y adaptable. Duplica tu espacio útil sin obras ni herramientas.</p>
-      </article>
-      <article class="benefit">
-        <div class="b-icon">✨</div>
-        <h3>Orden al instante</h3>
-        <p>Todo a la vista. Encuentra lo que buscas en segundos y tu cocina se ve de revista.</p>
-      </article>
-      <article class="benefit">
-        <div class="b-icon">🧼</div>
-        <h3>Higiene real</h3>
-        <p>Libre de BPA, fácil de lavar. Se acabaron las migajas escondidas.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- Productos -->
-<section class="products">
+<section id="categorias" class="cats">
   <div class="container">
     <header class="section-head">
-      <h2 class="editorial">Elige <em>tu set</em></h2>
-      <p>Ambos incluyen envío gratis a todo Chile.</p>
+      <span class="eyebrow">Categorías</span>
+      <h2 class="editorial">Una pieza para <em>cada rincón</em>.</h2>
     </header>
-
-    <div class="product-grid">
-      <article class="product">
-        <div class="product-media" style="background-image:url('assets/img/clean/despensa.jpg')">
-          <span class="tag">Más vendido</span>
-        </div>
-        <div class="product-body">
-          <h3>Set Esencial · 5 organizadores</h3>
-          <p class="desc">Perfecto para empezar: especias, despensa o un cajón principal.</p>
-          <div class="price-row">
-            <div class="price">
-              <span class="old">$20.000</span>
-              <span class="new">$10.000</span>
-            </div>
-            <span class="shipping">Envío gratis</span>
-          </div>
-          <a href="#pedido" class="btn btn-dark btn-block" data-product="Set Esencial · 5 Organizadores · $10.000">Pedir Set Esencial</a>
-        </div>
+    <div class="cats-grid">
+      <article class="cat">
+        <div class="cat-media" style="background-image:url('assets/img/clean/especiero.jpg')"></div>
+        <h3>Especias</h3>
+        <p>Frascos visibles, etiquetas al frente.</p>
       </article>
-
-      <article class="product featured">
-        <div class="product-media" style="background-image:url('assets/img/clean/cubiertos.jpg')">
-          <span class="tag tag-accent">Mejor valor</span>
-        </div>
-        <div class="product-body">
-          <h3>Set Completo · 10 organizadores</h3>
-          <p class="desc">Ordena toda tu cocina de una vez: especias, despensa, cajones y repisas.</p>
-          <div class="price-row">
-            <div class="price">
-              <span class="old">$100.000</span>
-              <span class="new">$50.000</span>
-            </div>
-            <span class="shipping">Envío gratis</span>
-          </div>
-          <a href="#pedido" class="btn btn-accent btn-block" data-product="Set Completo · 10 Organizadores · $50.000">Pedir Set Completo</a>
-        </div>
+      <article class="cat">
+        <div class="cat-media" style="background-image:url('assets/img/clean/despensa.jpg')"></div>
+        <h3>Despensa</h3>
+        <p>Todo a la vista, nada olvidado al fondo.</p>
+      </article>
+      <article class="cat">
+        <div class="cat-media" style="background-image:url('assets/img/clean/cubiertos.jpg')"></div>
+        <h3>Cajones</h3>
+        <p>Separadores que duplican el espacio útil.</p>
+      </article>
+      <article class="cat">
+        <div class="cat-media" style="background-image:url('assets/img/clean/cocina.jpg')"></div>
+        <h3>Repisas</h3>
+        <p>Modulares, apilables, infinitamente configurables.</p>
       </article>
     </div>
   </div>
 </section>
 
-<!-- Video / reel de Instagram -->
+<section id="historia" class="historia">
+  <div class="container historia-grid">
+    <div class="historia-copy">
+      <span class="eyebrow">Nuestra historia</span>
+      <h2 class="editorial">Empezamos con una cocina <em>caótica</em> y la promesa de ordenarla.</h2>
+      <p>Modonido nació en Santiago buscando una forma honesta de resolver el desorden diario. Nada de gadgets complicados: piezas modulares que encajan donde haga falta y se quedan ahí, limpias y útiles, durante años.</p>
+      <p>Hoy trabajamos con hogares de todo Chile. Cada set sale de nuestro taller con la misma idea simple: <em>un objeto bien hecho es el que desaparece en el uso</em>.</p>
+      <a href="#productos" class="btn btn-dark">Ver la colección</a>
+    </div>
+    <div class="historia-visual">
+      <div class="sphere"></div>
+    </div>
+  </div>
+</section>
+
 <section id="reel" class="reel">
   <div class="container reel-grid">
     <div class="reel-copy">
-      <span class="eyebrow">Míralo en acción</span>
-      <h2 class="editorial">Una cocina ordenada,<br><em>en 15 segundos</em>.</h2>
-      <p>Mira cómo nuestros organizadores transforman una cocina desordenada en un espacio limpio y funcional.</p>
-      <a href="https://instagram.com/pruebaads59" target="_blank" rel="noopener" class="btn btn-outline">Ver más en Instagram</a>
+      <span class="eyebrow">En acción</span>
+      <h2 class="editorial">Míralo funcionar<br><em>en 15 segundos</em>.</h2>
+      <p>Una cocina real, antes y después. Sin trucos, sin obras, sin complicaciones.</p>
+      <a href="https://instagram.com/pruebaads59" target="_blank" rel="noopener" class="btn btn-outline">Ver en Instagram →</a>
     </div>
     <div class="reel-wrap">
       <div class="phone">
         <div class="phone-notch"></div>
-        <video
-          class="phone-video"
-          src="assets/video/reel-modonido.mp4"
+        <video class="phone-video" src="assets/video/reel-modonido.mp4"
           autoplay muted loop playsinline controls
           poster="assets/img/clean/especiero.jpg"></video>
       </div>
@@ -157,32 +119,67 @@
   </div>
 </section>
 
-<!-- Testimonio destacado -->
-<section class="quote">
-  <div class="container quote-inner">
-    <blockquote>
-      <div class="stars">★★★★★</div>
-      <p>"No pensé que un par de organizadores me cambiarían la vida. Mi cocina pasó de caos total a verse como de revista. Vale cada peso."</p>
-      <footer>— Camila R., Santiago · Compró el Set Completo</footer>
-    </blockquote>
+<section id="productos" class="productos">
+  <div class="container">
+    <header class="section-head">
+      <span class="eyebrow">Colección</span>
+      <h2 class="editorial">Dos sets. <em>Infinitas</em> combinaciones.</h2>
+    </header>
+
+    <article class="prod">
+      <div class="prod-num">01</div>
+      <div class="prod-body">
+        <h3>Set Esencial</h3>
+        <p>Cinco organizadores para empezar. Ideal para especias, despensa o un cajón principal.</p>
+        <div class="prod-foot">
+          <div class="prod-price">
+            <span class="old">$20.000</span>
+            <span class="new">$10.000</span>
+          </div>
+          <a href="#pedido" class="btn btn-dark" data-product="Set Esencial · 5 Organizadores · $10.000">Pedir →</a>
+        </div>
+      </div>
+      <div class="prod-media" style="background-image:url('assets/img/clean/despensa.jpg')"></div>
+    </article>
+
+    <article class="prod prod-reverse">
+      <div class="prod-num">02</div>
+      <div class="prod-body">
+        <h3>Set Completo</h3>
+        <p>Diez organizadores para transformar toda la cocina: especias, despensa, cajones y repisas.</p>
+        <div class="prod-foot">
+          <div class="prod-price">
+            <span class="old">$100.000</span>
+            <span class="new">$50.000</span>
+          </div>
+          <a href="#pedido" class="btn btn-accent" data-product="Set Completo · 10 Organizadores · $50.000">Pedir →</a>
+        </div>
+      </div>
+      <div class="prod-media" style="background-image:url('assets/img/clean/cubiertos.jpg')"></div>
+    </article>
   </div>
 </section>
 
-<!-- Formulario de pedido -->
+<section class="testis">
+  <div class="container">
+    <header class="section-head">
+      <span class="eyebrow">Voces</span>
+      <h2 class="editorial">Lo que dicen quienes <em>ya ordenaron</em>.</h2>
+    </header>
+    <div class="testis-grid">
+      <blockquote><p>"No pensé que un par de organizadores me cambiarían la vida. Mi cocina pasó de caos total a verse como de revista."</p><footer>— Camila R., Santiago</footer></blockquote>
+      <blockquote><p>"Llegó rápido, encajó perfecto en mi despensa. Volvería a comprar sin dudarlo."</p><footer>— Francisca M., Viña del Mar</footer></blockquote>
+    </div>
+  </div>
+</section>
+
 <section id="pedido" class="order">
   <div class="container order-grid">
     <div class="order-copy">
       <span class="eyebrow">Haz tu pedido</span>
       <h2 class="editorial">Completa tus datos<br>y te contactamos <em>en minutos</em>.</h2>
-      <p>Te enviaremos los datos de transferencia por correo o Instagram. Envío gratis a todo Chile.</p>
-      <ul class="order-benefits">
-        <li>— Despacho en 24–72h</li>
-        <li>— Pago seguro por transferencia</li>
-        <li>— Garantía de satisfacción 30 días</li>
-        <li>— Soporte por Instagram <a href="https://instagram.com/pruebaads59" target="_blank" rel="noopener">@pruebaads59</a></li>
-      </ul>
+      <p>Te enviamos los datos de transferencia por correo o Instagram. Envío gratis a todo Chile.</p>
     </div>
-
     <form class="order-form" id="orderForm" novalidate>
       <label>Producto
         <select name="producto" id="producto" required>
@@ -192,92 +189,49 @@
         </select>
       </label>
       <div class="row">
-        <label>Nombre completo
-          <input type="text" name="nombre" required placeholder="Ej: María González">
-        </label>
-        <label>Email
-          <input type="email" name="email" required placeholder="tucorreo@ejemplo.cl">
-        </label>
+        <label>Nombre<input type="text" name="nombre" required></label>
+        <label>Email<input type="email" name="email" required></label>
       </div>
       <div class="row">
-        <label>Teléfono
-          <input type="tel" name="telefono" required placeholder="+56 9 1234 5678">
-        </label>
-        <label>Región
-          <select name="region" required>
-            <option value="">Selecciona…</option>
-            <option>Arica y Parinacota</option><option>Tarapacá</option><option>Antofagasta</option>
-            <option>Atacama</option><option>Coquimbo</option><option>Valparaíso</option>
-            <option>Metropolitana</option><option>O'Higgins</option><option>Maule</option>
-            <option>Ñuble</option><option>Biobío</option><option>Araucanía</option>
-            <option>Los Ríos</option><option>Los Lagos</option><option>Aysén</option><option>Magallanes</option>
-          </select>
-        </label>
+        <label>Teléfono<input type="tel" name="telefono" required></label>
+        <label>Región<input type="text" name="region" required></label>
       </div>
-      <label>Ciudad / Comuna
-        <input type="text" name="ciudad" required placeholder="Ej: Ñuñoa">
-      </label>
-      <label>Dirección de despacho
-        <input type="text" name="direccion" required placeholder="Calle, número, depto.">
-      </label>
+      <label>Dirección de despacho<input type="text" name="direccion" required></label>
       <button type="submit" class="btn btn-accent btn-block btn-lg">Confirmar pedido →</button>
-      <p class="form-note">Sin pago adelantado en el sitio. Recibirás los datos por correo.</p>
     </form>
-
     <div class="order-success" id="orderSuccess" hidden>
       <div class="check">✓</div>
       <h3>¡Pedido recibido!</h3>
-      <p>Te contactaremos muy pronto con los datos de transferencia.</p>
+      <p>Te contactamos muy pronto con los datos de transferencia.</p>
     </div>
   </div>
 </section>
 
-<!-- Mini FAQ -->
-<section class="faq">
+<section id="faq" class="faq">
   <div class="container">
     <header class="section-head">
-      <h2 class="editorial">Preguntas <em>frecuentes</em></h2>
+      <span class="eyebrow">FAQ</span>
+      <h2 class="editorial">Preguntas <em>frecuentes</em>.</h2>
     </header>
     <div class="faq-list">
-      <details open>
-        <summary>¿El envío es realmente gratis?</summary>
-        <p>Sí. Enviamos gratis a todo Chile para ambos sets, sin monto mínimo. Despacho en 24 a 72 horas hábiles en la mayoría de las regiones.</p>
-      </details>
-      <details>
-        <summary>¿Cómo se paga?</summary>
-        <p>Por transferencia bancaria. Al enviar el formulario te llegan los datos de la cuenta por correo para confirmar el pedido.</p>
-      </details>
-      <details>
-        <summary>¿Tienen garantía?</summary>
-        <p>Sí. 30 días de garantía de satisfacción. Si el producto no cumple tus expectativas, lo cambiamos o te devolvemos tu dinero.</p>
-      </details>
+      <details open><summary>¿El envío es realmente gratis?</summary><p>Sí, a todo Chile, sin monto mínimo. Despacho en 24 a 72 horas hábiles.</p></details>
+      <details><summary>¿Cómo se paga?</summary><p>Por transferencia bancaria. Te enviamos los datos al confirmar.</p></details>
+      <details><summary>¿Tienen garantía?</summary><p>Sí. 30 días de satisfacción. Cambio o devolución si no cumple tus expectativas.</p></details>
+      <details><summary>¿Son libres de BPA?</summary><p>Totalmente. Materiales aptos para contacto con alimentos.</p></details>
     </div>
   </div>
 </section>
 
-<!-- CTA final -->
-<section class="cta-final">
-  <div class="container">
-    <h2 class="editorial">Tu cocina ordenada, <em>hoy</em>.</h2>
-    <p>Aprovecha la oferta de lanzamiento con 50% de descuento y envío gratis.</p>
-    <a href="#pedido" class="btn btn-accent btn-lg">Pedir mi set ahora</a>
-  </div>
-</section>
-
-<!-- Footer simple -->
 <footer class="site-footer">
   <div class="container footer-inner">
-    <img src="assets/logo-light.svg" alt="Modonido" height="36">
+    <img src="assets/logo-light.svg" alt="Modonido" height="40">
     <div class="footer-links">
       <a href="https://instagram.com/pruebaads59" target="_blank" rel="noopener">@pruebaads59</a>
       <span>WhatsApp · próximamente</span>
-      <span>© <span id="year"></span> Modonido · Chile</span>
+      <span>© <span id="year"></span> Modonido</span>
     </div>
   </div>
 </footer>
-
-<!-- Sticky CTA mobile -->
-<a href="#pedido" class="sticky-cta">Pedir ahora · Envío gratis</a>
 
 <script src="script.js"></script>
 </body>
